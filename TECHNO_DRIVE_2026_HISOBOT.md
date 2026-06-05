@@ -1,201 +1,109 @@
 # «TECHNO DRIVE — 2026» MUSOBAQASI — DRON YO'NALISHI
 ## O'QUV BAZASINI TASHKIL ETISH UCHUN MOLIYAVIY HISOB-KITOB (SMETA)
 
----
-
 **Kimga:** O'zbekiston Respublikasi Ichki ishlar vaziri
+
 **Kimdan:** Ichki ishlar akademiyasi litseyi (dron yo'nalishi)
-**Mavzu:** «TECHNO DRIVE — 2026» ochiq musobaqasining dron yo'nalishida ishtirok etish va litseyda FPV-dron o'quv bazasini tashkil etish uchun zarur jihozlar smetasi
+
+**Mavzu:** «TECHNO DRIVE — 2026» ochiq musobaqasining dron yo'nalishida ishtirok etish va litseyda FPV-dron o'quv bazasini tashkil etish uchun zarur jihozlar bo'yicha moliyaviy hisob-kitob
 
 ---
 
 ## 1. ASOSLANTIRISH (MAQSAD)
 
-O'zbekiston Respublikasi Mustaqilligining 35 yilligiga bag'ishlangan **«TECHNO DRIVE — 2026»** ochiq musobaqasi 2026-yil 14–16-avgust kunlari Termiz shahrida o'tkaziladi. Musobaqaning dron yo'nalishi ikki turdan iborat:
+O'zbekiston Respublikasi Mustaqilligining 35 yilligiga bag'ishlangan «TECHNO DRIVE — 2026» ochiq musobaqasi 2026-yil 14–16-avgust kunlari Termiz shahrida o'tkaziladi. Ushbu nufuzli tadbir mamlakatimizdagi yoshlarni zamonaviy texnologiyalar, aviatsiya va kibersport yo'nalishlariga jalb etishga qaratilgan bo'lib, unda aviamodel, raketamodel, FPV dronlar, jangovar robototexnika va kibersport bo'yicha bellashuvlar tashkil etiladi. Musobaqaning dron yo'nalishi ikki asosiy turdan iborat: birinchisi — «Drone Racing», ya'ni 5 dyuymli dronlarda to'siqli trassani imkon qadar qisqa vaqtda bosib o'tish; ikkinchisi — «Drone Darts», ya'ni 7–10 dyuymli dronlarda havoda yukni ilib olish, to'siqlardan o'tish va uni nishonga aniq tushirish bilan bog'liq murakkab mahorat sinovi.
 
-- **Drone Racing** — 5 dyuymli dronlarda to'siqli trassani vaqtga qarab bosib o'tish;
-- **Drone Darts** — 7–10 dyuymli dronlarda yukni ilib olish, to'siqlardan o'tish va nishonga aniq tushirish.
+Bugungi kunda uchuvchisiz uchish apparatlari (dronlar) nafaqat sport va ko'ngilochar soha, balki davlat boshqaruvi, jamoat xavfsizligini ta'minlash, qidiruv-qutqaruv ishlari, monitoring va nazorat tizimlarining ajralmas qismiga aylanib bormoqda. Ayniqsa ichki ishlar organlari faoliyatida dron texnologiyalari tobora keng qo'llanilayotgani sababli, ushbu yo'nalishda malakali, texnik bilimga ega va amaliy ko'nikmalarni puxta egallagan yosh kadrlarni erta yoshdan tayyorlash strategik ahamiyat kasb etadi. Shu nuqtai nazardan, Ichki ishlar akademiyasi litseyida dron yo'nalishi bo'yicha zamonaviy o'quv bazasini tashkil etish kelajakka qaratilgan muhim qadam hisoblanadi.
 
-Litseyda dron uchirish bo'yicha o'quv xonasi mavjud bo'lib, **nazariy darslar uchun barcha sharoit yaratilgan**. Biroq amaliy va simulyatsion mashg'ulotlar uchun dronlar, kompyuter texnikasi va tegishli jihozlar mavjud emas.
+Hozirgi vaqtda litseyda dron uchirish bo'yicha o'quv xonasi mavjud bo'lib, nazariy darslar uchun barcha zarur sharoit yaratilgan. Biroq amaliy va simulyatsion mashg'ulotlarni tashkil etish uchun zarur bo'lgan dronlar, kompyuter texnikasi, boshqaruv jihozlari hamda ehtiyot qismlar mavjud emas. Bu esa o'quvchilarning bilimlarni faqat nazariy darajada o'zlashtirishi bilan cheklanib qolishiga, amaliy ko'nikmalar shakllanmasligiga va musobaqada munosib ishtirok eta olmasligiga olib kelmoqda. Mazkur muammoni hal etish maqsadida litseyni zamonaviy jihozlar bilan ta'minlash zarurati yuzaga keldi.
 
-Ushbu hisob-kitob **10 nafar o'quvchi (bir vaqtda) va 1 nafar o'qituvchi** uchun mo'ljallangan bo'lib, ta'lim **nazariy + kompyuter simulyatsiyasi + amaliy** shakllarda olib boriladi.
+Ushbu hisob-kitob 10 nafar o'quvchi (bir vaqtning o'zida shug'ullanadigan) va 1 nafar o'qituvchi uchun mo'ljallangan bo'lib, ta'lim jarayoni uch bosqichli — nazariy, kompyuter simulyatsiyasi va amaliy mashg'ulot shaklida olib boriladi. Ushbu uslubiy yondashuv jahon amaliyotida o'zini oqlagan eng samarali va tejamkor yo'l hisoblanadi. Avval o'quvchi nazariy bilimlarni egallaydi, so'ngra kompyuter simulyatorida haqiqiy boshqaruv pulti yordamida uchish ko'nikmalarini mustahkamlaydi va shundan keyingina haqiqiy dronlarni boshqarishga o'tadi. Bu yondashuv qimmat jihozlarning behuda shikastlanishining oldini oladi, o'quvchining xavfsizligini ta'minlaydi va o'qitish samaradorligini sezilarli darajada oshiradi.
 
-> Narxlar — 2026-yil holatidagi **taxminiy bozor narxlari**. Hisob kursi: **1 USD ≈ 13 000 so'm**. Yakuniy narxlar yetkazib beruvchining rasmiy tijorat taklifi (KP) asosida tasdiqlanadi.
-
----
-
-## 2. 1-BO'LIM: SIMULYATSIYA (KOMPYUTER) BOSQICHI
-
-O'quvchilar avval kompyuter simulyatorida (Velocidrone / Liftoff / DRL Simulator) haqiqiy radiopult bilan uchirishni o'rganadi. Bu bosqich qimmat dronlarni sindirmasdan ko'nikma hosil qilish imkonini beradi.
-
-### 2.1. Bitta kompyuter (sistemnik) tarkibi
-
-| № | Komponent | Tavsiya model | Narxi (USD) | Narxi (so'm) |
-|---|-----------|---------------|------------:|-------------:|
-| 1 | Protsessor (CPU) | Intel Core i5-12400F | 145 | 1 885 000 |
-| 2 | Sovutgich | DeepCool AK400 | 30 | 390 000 |
-| 3 | Ona plata | B660 / B760 (mATX) | 120 | 1 560 000 |
-| 4 | Operativ xotira (RAM) | 16 GB DDR4 3200 (2×8) | 45 | 585 000 |
-| 5 | Videokarta (GPU) | RTX 4060 8 GB | 320 | 4 160 000 |
-| 6 | SSD | 1 TB NVMe M.2 | 65 | 845 000 |
-| 7 | Quvvat bloki (PSU) | 650 W 80+ Bronze | 60 | 780 000 |
-| 8 | Korpus | ATX/mATX (shamollatishli) | 50 | 650 000 |
-| 9 | Windows 11 litsenziya | 64-bit | 130 | 1 690 000 |
-| | **JAMI (1 sistemnik)** | | **965** | **12 545 000** |
-
-### 2.2. Bitta to'liq ish o'rni (workstation)
-
-| № | Element | Narxi (USD) | Narxi (so'm) |
-|---|---------|------------:|-------------:|
-| 1 | Sistemnik (2.1-jadval) | 965 | 12 545 000 |
-| 2 | Monitor 24" Full HD 144 Gs IPS | 150 | 1 950 000 |
-| 3 | Klaviatura + sichqoncha (simli) | 22 | 286 000 |
-| 4 | Quloqchin (mikrofonli) | 28 | 364 000 |
-| 5 | UPS (uzluksiz quvvat manbai) | 70 | 910 000 |
-| 6 | Radiopult (TX, ELRS) — sim + amaliyot uchun | 70 | 910 000 |
-| 7 | Simulyator litsenziyasi (Velocidrone/Liftoff) | 20 | 260 000 |
-| | **JAMI (1 ish o'rni)** | **1 325** | **17 225 000** |
-
-### 2.3. Simulyatsiya bosqichi — UMUMIY (11 ta ish o'rni)
-
-| № | Nomi | Soni | Birlik (USD) | Jami (USD) | Jami (so'm) |
-|---|------|-----:|------------:|-----------:|------------:|
-| 1 | To'liq ish o'rni (2.2-jadval) | 11 | 1 325 | 14 575 | 189 475 000 |
-| 2 | Tarmoq kommutatori (switch, 16-port) | 1 | 60 | 60 | 780 000 |
-| 3 | Tarmoq kabellari (RJ-45) | 11 | 3 | 33 | 429 000 |
-| | **SIMULYATSIYA JAMI** | | | **≈ 14 668** | **≈ 190 684 000** |
+Mazkur hujjatda keltirilgan narxlar — 2026-yil holatidagi taxminiy bozor narxlari bo'lib, hisob-kitobda 1 USD ≈ 13 000 so'm kursi qo'llanilgan. Narxlar yetkazib beruvchi, brend, jihozning analog yoki raqamli (HD) turi hamda valyuta kursiga qarab o'zgarishi mumkin. Yakuniy summalar yetkazib beruvchi tashkilotning rasmiy tijorat taklifi (KP) asosida aniqlashtirilib tasdiqlanadi.
 
 ---
 
-## 3. 2-BO'LIM: AMALIY MASHG'ULOT — DRONLAR
+## 2. SIMULYATSIYA (KOMPYUTER) BOSQICHI
 
-| № | Nomi | Soni | Birlik (USD) | Jami (USD) | Jami (so'm) |
-|---|------|-----:|------------:|-----------:|------------:|
-| 1 | Tinywhoop dron (65–75 mm, boshlang'ich, xona ichi) | 6 | 100 | 600 | 7 800 000 |
-| 2 | 5" FPV poyga droni (BNF, Drone Racing) | 4 | 300 | 1 200 | 15 600 000 |
-| 3 | 5" zaxira ramka (frame) | 4 | 30 | 120 | 1 560 000 |
-| 4 | 7–10" FPV dron (BNF, Drone Darts) | 2 | 450 | 900 | 11 700 000 |
-| 5 | Yuk ilib olish mexanizmi (servo/elektromagnit ilgak) | 4 | 30 | 120 | 1 560 000 |
-| 6 | Halqali yuk maketlari (mashq uchun) | 10 | 5 | 50 | 650 000 |
-| | **DRONLAR JAMI** | | | **≈ 2 990** | **≈ 38 870 000** |
+O'quv jarayonining birinchi va eng muhim texnik bosqichi kompyuter simulyatsiyasidir. O'quvchilar avval maxsus simulyator dasturlarida (Velocidrone, Liftoff yoki DRL Simulator) haqiqiy radiopult yordamida dron uchirishni mashq qiladilar. Bu bosqich qimmat dronlarni sindirmasdan, xavfsiz sharoitda boshlang'ich va o'rta darajadagi uchish ko'nikmalarini shakllantirish imkonini beradi. FPV simulyatorlari yuqori va barqaror kadrlar tezligini hamda past kechikishni talab qilgani sababli, o'rta-yuqori darajadagi kompyuter konfiguratsiyasi tanlangan.
+
+Har bir kompyuterning (sistemnik) tarkibiga quyidagi komponentlar kiradi: Intel Core i5-12400F protsessori (taxminan 145 AQSh dollari yoki 1 885 000 so'm), DeepCool AK400 sovutgichi (30 dollar, 390 000 so'm), B660 yoki B760 rusumli ona plata (120 dollar, 1 560 000 so'm), 16 GB hajmli DDR4 3200 MGs operativ xotira (45 dollar, 585 000 so'm), NVIDIA RTX 4060 8 GB videokartasi (320 dollar, 4 160 000 so'm), 1 TB hajmli NVMe M.2 SSD disk (65 dollar, 845 000 so'm), 650 Vt quvvatli 80+ Bronze quvvat bloki (60 dollar, 780 000 so'm), shamollatishi yaxshi ATX korpus (50 dollar, 650 000 so'm) hamda Windows 11 operatsion tizimi litsenziyasi (130 dollar, 1 690 000 so'm). Bitta sistemnikning umumiy narxi taxminan 965 dollar yoki 12 545 000 so'mni tashkil etadi.
+
+Bitta to'liq ish o'rni esa sistemnikdan tashqari quyidagilarni o'z ichiga oladi: 24 dyuymli, Full HD aniqlikdagi, 144 Gs yangilanish chastotali IPS monitor (150 dollar, 1 950 000 so'm), simli klaviatura va sichqoncha to'plami (22 dollar, 286 000 so'm), mikrofonli quloqchin (28 dollar, 364 000 so'm), uzluksiz quvvat manbai — UPS (70 dollar, 910 000 so'm), ELRS protokolli radiopult (70 dollar, 910 000 so'm) hamda simulyator dasturi litsenziyasi (20 dollar, 260 000 so'm). Shunday qilib, bitta to'liq ish o'rnining narxi taxminan 1 325 dollar yoki 17 225 000 so'mni tashkil etadi. Bunda radiopult kelajakda amaliy uchish uchun ham ishlatiladi, ya'ni bitta pult ham simulyator, ham haqiqiy dron uchun xizmat qiladi.
+
+10 nafar o'quvchi va 1 nafar o'qituvchi uchun jami 11 ta to'liq ish o'rni zarur bo'lib, bu 14 575 dollarni (189 475 000 so'm) tashkil etadi. Bundan tashqari, 16 portli tarmoq kommutatori (switch) — 60 dollar (780 000 so'm) va 11 ta tarmoq kabeli — 33 dollar (429 000 so'm) talab etiladi. Simulyatsiya bosqichi bo'yicha umumiy xarajat taxminan 14 668 dollar yoki 190 684 000 so'mni tashkil etadi.
 
 ---
 
-## 4. 3-BO'LIM: BOSHQARUV VA KO'RISH JIHOZLARI
+## 3. AMALIY MASHG'ULOT — DRONLAR
 
-| № | Nomi | Soni | Birlik (USD) | Jami (USD) | Jami (so'm) |
-|---|------|-----:|------------:|-----------:|------------:|
-| 1 | Radiopult — TX (ELRS) | 11 | — | 0* | 0* |
-| 2 | FPV ko'zoynak (goggles) | 6 | 150 | 900 | 11 700 000 |
-| 3 | FPV monitor (kuzatuv uchun) | 2 | 80 | 160 | 2 080 000 |
-| 4 | Pult batareyalari + zaryadlagich (to'plam) | 1 | 30 | 30 | 390 000 |
-| | **BOSHQARUV/KO'RISH JAMI** | | | **≈ 1 090** | **≈ 14 170 000** |
+Amaliy mashg'ulotlar uchun turli darajadagi dronlar zarur. Boshlang'ich va xona ichida xavfsiz uchish uchun 6 ta Tinywhoop turidagi kichik dron (65–75 mm) olinadi, ularning har biri taxminan 100 dollar (1 300 000 so'm), jami 600 dollar (7 800 000 so'm). «Drone Racing» yo'nalishi uchun 4 ta 5 dyuymli FPV poyga droni (yig'ilgan, BNF holatda) zarur bo'lib, har biri 300 dollardan jami 1 200 dollar (15 600 000 so'm) hisoblanadi. Poyga dronlari tez-tez shikastlangani sababli ularga 4 ta zaxira ramka (frame) ham olinadi — har biri 30 dollardan jami 120 dollar (1 560 000 so'm).
 
-> \* Radiopult simulyatsiya bo'limida (2.2-jadval) hisoblangan — bitta pult ikkala maqsadga xizmat qiladi, takror sanalmaydi.
+«Drone Darts» yo'nalishi uchun ko'taruvchanligi yuqori bo'lgan 2 ta 7–10 dyuymli FPV dron talab etiladi, har biri taxminan 450 dollardan jami 900 dollar (11 700 000 so'm). Reglamentga muvofiq yukni ilib olish uchun maxsus mexanizm (servo yoki elektromagnit ilgak) kerak — 4 ta, har biri 30 dollardan jami 120 dollar (1 560 000 so'm). Nishonga tushirish mashqlari uchun esa 10 ta halqali yuk maketi olinadi — har biri 5 dollardan jami 50 dollar (650 000 so'm). Dronlar bo'yicha umumiy xarajat taxminan 2 990 dollar yoki 38 870 000 so'mni tashkil etadi.
 
 ---
 
-## 5. 4-BO'LIM: BATAREYA VA ZARYADLASH TIZIMI
+## 4. BOSHQARUV VA KO'RISH JIHOZLARI
 
-| № | Nomi | Soni | Birlik (USD) | Jami (USD) | Jami (so'm) |
-|---|------|-----:|------------:|-----------:|------------:|
-| 1 | Tinywhoop batareya (1S, 300–450 mAh) | 30 | 3.5 | 105 | 1 365 000 |
-| 2 | Tinywhoop zaryadlagich (1S, 6-portli) | 2 | 25 | 50 | 650 000 |
-| 3 | LiPo batareya — 5" dron (6S, 1300 mAh) | 20 | 25 | 500 | 6 500 000 |
-| 4 | LiPo batareya — 7–10" dron (6S, katta sig'im) | 8 | 48 | 384 | 4 992 000 |
-| 5 | Ko'p kanalli LiPo zaryadlagich | 2 | 75 | 150 | 1 950 000 |
-| 6 | Quvvat manbai (Power Supply) | 2 | 50 | 100 | 1 300 000 |
-| 7 | LiPo xavfsizlik sumkasi (yong'inga chidamli) | 6 | 10 | 60 | 780 000 |
-| 8 | Batareya tekshirgich (lipo checker/alarm) | 4 | 5 | 20 | 260 000 |
-| | **BATAREYA TIZIMI JAMI** | | | **≈ 1 369** | **≈ 17 797 000** |
+Dronni uchirish va kuzatish uchun maxsus jihozlar zarur. Radiopult (ELRS protokolli, 11 ta) simulyatsiya bo'limida allaqachon hisobga olingani sababli bu yerda takror sanalmaydi — bitta pult ikkala maqsadga xizmat qiladi. Birinchi shaxs ko'rinishida (FPV) uchish uchun 6 ta FPV ko'zoynak (goggles) zarur bo'lib, har biri taxminan 150 dollardan jami 900 dollar (11 700 000 so'm) hisoblanadi. O'qituvchi va guruh tomonidan uchish jarayonini kuzatish uchun 2 ta FPV monitor olinadi — har biri 80 dollardan jami 160 dollar (2 080 000 so'm). Bundan tashqari, radiopultlar uchun zaryadlanuvchi batareyalar va zaryadlagich to'plami — 30 dollar (390 000 so'm) talab etiladi. Ushbu bo'lim bo'yicha umumiy xarajat taxminan 1 090 dollar yoki 14 170 000 so'mni tashkil etadi.
 
 ---
 
-## 6. 5-BO'LIM: EHTIYOT QISMLAR (RASXOD MATERIALLARI)
+## 5. BATAREYA VA ZARYADLASH TIZIMI
 
-| № | Nomi | Soni | Birlik (USD) | Jami (USD) | Jami (so'm) |
-|---|------|-----:|------------:|-----------:|------------:|
-| 1 | Propeller 5" (4 donali to'plam) | 30 | 2.5 | 75 | 975 000 |
-| 2 | Propeller 7–10" (to'plam) | 15 | 5 | 75 | 975 000 |
-| 3 | Motor 2207 (5" dron) | 8 | 20 | 160 | 2 080 000 |
-| 4 | Motor (7–10" dron) | 4 | 28 | 112 | 1 456 000 |
-| 5 | ESC (4-in-1 quvvat platasi) | 4 | 50 | 200 | 2 600 000 |
-| 6 | Flight Controller (FC) | 4 | 50 | 200 | 2 600 000 |
-| 7 | FPV kamera | 6 | 25 | 150 | 1 950 000 |
-| 8 | VTX (video uzatgich) + antenna | 6 | 30 | 180 | 2 340 000 |
-| 9 | Qabul qilgich (ELRS receiver) | 6 | 18 | 108 | 1 404 000 |
-| 10 | Simlar, konnektorlar, termousadka (to'plam) | 1 | 50 | 50 | 650 000 |
-| | **EHTIYOT QISMLAR JAMI** | | | **≈ 1 310** | **≈ 17 030 000** |
+FPV uchishda vaqtning katta qismi batareyalarni zaryadlashga ketadi, shu sababli mashg'ulotlar uzluksiz davom etishi uchun yetarli miqdorda akkumulyator va zaryadlash jihozlari bo'lishi shart. Tinywhoop dronlar uchun 30 ta 1S quvvatli batareya (har biri 3,5 dollardan jami 105 dollar, 1 365 000 so'm) va 2 ta 6 portli zaryadlagich (har biri 25 dollardan jami 50 dollar, 650 000 so'm) zarur. 5 dyuymli dronlar uchun 20 ta 6S LiPo batareya (har biri 25 dollardan jami 500 dollar, 6 500 000 so'm), 7–10 dyuymli dronlar uchun esa katta sig'imli 8 ta 6S LiPo batareya (har biri 48 dollardan jami 384 dollar, 4 992 000 so'm) olinadi.
+
+Zaryadlash uchun 2 ta ko'p kanalli LiPo zaryadlagich (har biri 75 dollardan jami 150 dollar, 1 950 000 so'm) va 2 ta quvvat manbai (har biri 50 dollardan jami 100 dollar, 1 300 000 so'm) kerak bo'ladi. Xavfsizlik nuqtai nazaridan 6 ta yong'inga chidamli LiPo saqlash sumkasi (har biri 10 dollardan jami 60 dollar, 780 000 so'm) va batareya holatini nazorat qiluvchi 4 ta tekshirgich (har biri 5 dollardan jami 20 dollar, 260 000 so'm) majburiy hisoblanadi. Batareya va zaryadlash tizimi bo'yicha umumiy xarajat taxminan 1 369 dollar yoki 17 797 000 so'mni tashkil etadi.
 
 ---
 
-## 7. 6-BO'LIM: TA'MIRLASH VA YIG'ISH ASBOBLARI
+## 6. EHTIYOT QISMLAR (RASXOD MATERIALLARI)
 
-| № | Nomi | Soni | Birlik (USD) | Jami (USD) | Jami (so'm) |
-|---|------|-----:|------------:|-----------:|------------:|
-| 1 | Kavsharlash stansiyasi (soldering station) | 2 | 50 | 100 | 1 300 000 |
-| 2 | Kavsharlash simi va flyus (to'plam) | 1 | 20 | 20 | 260 000 |
-| 3 | Otvyortkalar to'plami (precision, hex) | 4 | 15 | 60 | 780 000 |
-| 4 | Kusachki, pintset, plyoskogubsi (to'plam) | 4 | 15 | 60 | 780 000 |
-| 5 | Multimetr | 2 | 25 | 50 | 650 000 |
-| 6 | "Uchinchi qo'l" (PCB ushlagich) + lupa | 2 | 15 | 30 | 390 000 |
-| 7 | Termoyelim (hot glue) pistoleti | 2 | 10 | 20 | 260 000 |
-| 8 | Smoke-stopper / USB-C kabellar | 6 | 5 | 30 | 390 000 |
-| | **ASBOBLAR JAMI** | | | **≈ 370** | **≈ 4 810 000** |
+Dronlar mashg'ulot davomida tez-tez shikastlanadi, shu sababli ehtiyot qismlar zaxirasi o'quv jarayonining uzluksizligini ta'minlovchi eng muhim omillardan biridir. Ushbu bo'lim uchun quyidagilar zarur: 5 dyuymli dronlar uchun 30 to'plam propeller (har biri 2,5 dollardan jami 75 dollar, 975 000 so'm), 7–10 dyuymli dronlar uchun 15 to'plam propeller (har biri 5 dollardan jami 75 dollar, 975 000 so'm), 5 dyuymli dronlar uchun 8 ta 2207 sinfli motor (har biri 20 dollardan jami 160 dollar, 2 080 000 so'm) va 7–10 dyuymli dronlar uchun 4 ta motor (har biri 28 dollardan jami 112 dollar, 1 456 000 so'm).
+
+Shuningdek, 4 ta ESC — 4-in-1 quvvat platasi (har biri 50 dollardan jami 200 dollar, 2 600 000 so'm), 4 ta parvoz kontrolleri — FC (har biri 50 dollardan jami 200 dollar, 2 600 000 so'm), 6 ta FPV kamera (har biri 25 dollardan jami 150 dollar, 1 950 000 so'm), 6 ta video uzatgich (VTX) antennasi bilan (har biri 30 dollardan jami 180 dollar, 2 340 000 so'm), 6 ta ELRS qabul qilgich (har biri 18 dollardan jami 108 dollar, 1 404 000 so'm) hamda simlar, konnektorlar va termousadkadan iborat bitta to'plam (50 dollar, 650 000 so'm) talab etiladi. Ehtiyot qismlar bo'yicha umumiy xarajat taxminan 1 310 dollar yoki 17 030 000 so'mni tashkil etadi.
 
 ---
 
-## 8. 7-BO'LIM: XAVFSIZLIK JIHOZLARI
+## 7. TA'MIRLASH VA YIG'ISH ASBOBLARI
 
-| № | Nomi | Soni | Birlik (USD) | Jami (USD) | Jami (so'm) |
-|---|------|-----:|------------:|-----------:|------------:|
-| 1 | Himoya to'ri (safety net) + ustunlar — amaliy maydon | 1 to'plam | 1 000 | 1 000 | 13 000 000 |
-| 2 | Yong'in o'chirgich (LiPo uchun) | 2 | 40 | 80 | 1 040 000 |
-| 3 | Himoya ko'zoynaklari | 12 | 5 | 60 | 780 000 |
-| 4 | Birinchi tibbiy yordam quticha (aptechka) | 1 | 30 | 30 | 390 000 |
-| | **XAVFSIZLIK JAMI** | | | **≈ 1 170** | **≈ 15 210 000** |
+Dronlarni mustaqil ravishda yig'ish va shikastlangan qismlarni ta'mirlash uchun maxsus asboblar zarur. Bularga 2 ta kavsharlash stansiyasi (har biri 50 dollardan jami 100 dollar, 1 300 000 so'm), kavsharlash simi va flyusdan iborat to'plam (20 dollar, 260 000 so'm), 4 to'plam aniq otvyortkalar (precision, hex turidagi — har biri 15 dollardan jami 60 dollar, 780 000 so'm), 4 to'plam kusachki, pintset va plyoskogubsi (har biri 15 dollardan jami 60 dollar, 780 000 so'm) kiradi.
 
-> Himoya to'ri narxi maydon o'lchami (taxminan 15×15×5 m) va materialiga qarab o'zgaradi.
+Bundan tashqari, diagnostika uchun 2 ta multimetr (har biri 25 dollardan jami 50 dollar, 650 000 so'm), 2 ta "uchinchi qo'l" deb ataluvchi PCB ushlagich lupa bilan (har biri 15 dollardan jami 30 dollar, 390 000 so'm), 2 ta termoyelim pistoleti (har biri 10 dollardan jami 20 dollar, 260 000 so'm) hamda 6 ta sozlash kabeli va smoke-stopper (har biri 5 dollardan jami 30 dollar, 390 000 so'm) talab etiladi. Asboblar bo'yicha umumiy xarajat taxminan 370 dollar yoki 4 810 000 so'mni tashkil etadi.
 
 ---
 
-## 9. 8-BO'LIM: MUSOBAQA TRASSASI INVENTARI
+## 8. XAVFSIZLIK JIHOZLARI
 
-| № | Nomi | Soni | Birlik (USD) | Jami (USD) | Jami (so'm) |
-|---|------|-----:|------------:|-----------:|------------:|
-| 1 | FPV poyga darvozalari (gates) | 6 | 40 | 240 | 3 120 000 |
-| 2 | Poyga bayroqchalari / to'siqlar | 6 | 10 | 60 | 780 000 |
-| 3 | Nishon maketi (Drone Darts, R=10 m) | 1 | 50 | 50 | 650 000 |
-| | **TRASSA JAMI** | | | **≈ 350** | **≈ 4 550 000** |
+O'quvchilarning va atrofdagilarning xavfsizligini ta'minlash maqsadida bir qator jihozlar zarur. Eng muhimi — amaliy maydonni o'rab turuvchi himoya to'ri (safety net) va uning ustunlari bo'lib, bu dronning maydondan tashqariga uchib chiqishi va kishilarga shikast yetkazishining oldini oladi. Uning narxi maydon o'lchami (taxminan 15×15×5 metr) va materialiga qarab o'zgaradi, taxminiy qiymati 1 000 dollar (13 000 000 so'm). Shuningdek, LiPo batareyalarga mos 2 ta yong'in o'chirgich (har biri 40 dollardan jami 80 dollar, 1 040 000 so'm), 12 ta himoya ko'zoynagi (har biri 5 dollardan jami 60 dollar, 780 000 so'm) va 1 ta birinchi tibbiy yordam quticha — aptechka (30 dollar, 390 000 so'm) olinadi. Xavfsizlik jihozlari bo'yicha umumiy xarajat taxminan 1 170 dollar yoki 15 210 000 so'mni tashkil etadi.
+
+---
+
+## 9. MUSOBAQA TRASSASI INVENTARI
+
+Musobaqaga tayyorgarlik ko'rish va trassani mashq qilish uchun maxsus inventar talab etiladi. Bunga «Drone Racing» trassasini yig'ish uchun 6 ta FPV poyga darvozasi (gates — har biri 40 dollardan jami 240 dollar, 3 120 000 so'm), 6 ta poyga bayroqchasi va to'sig'i (har biri 10 dollardan jami 60 dollar, 780 000 so'm) hamda «Drone Darts» yo'nalishi uchun radiusi 10 metr bo'lgan belgili nishon maketi (50 dollar, 650 000 so'm) kiradi. Trassa inventari bo'yicha umumiy xarajat taxminan 350 dollar yoki 4 550 000 so'mni tashkil etadi.
 
 ---
 
 ## 10. YAKUNIY SMETA (UMUMIY HISOB-KITOB)
 
-| № | Bo'lim | Jami (USD) | Jami (so'm) |
-|---|--------|-----------:|------------:|
-| — | Nazariy xona jihozlari | **Mavjud (0)** | **Mavjud (0)** |
-| 1 | Simulyatsiya — 11 ta ish o'rni | 14 668 | 190 684 000 |
-| 2 | Dronlar | 2 990 | 38 870 000 |
-| 3 | Boshqaruv va ko'rish (FPV ko'zoynak) | 1 090 | 14 170 000 |
-| 4 | Batareya va zaryadlash tizimi | 1 369 | 17 797 000 |
-| 5 | Ehtiyot qismlar | 1 310 | 17 030 000 |
-| 6 | Ta'mirlash asboblari | 370 | 4 810 000 |
-| 7 | Xavfsizlik jihozlari | 1 170 | 15 210 000 |
-| 8 | Musobaqa trassasi inventari | 350 | 4 550 000 |
-| | **LOYIHA UMUMIY NARXI** | **≈ 23 317** | **≈ 303 121 000** |
+Nazariy darslar uchun zarur xona jihozlari litseyda allaqachon mavjud bo'lgani sababli ushbu hisob-kitobga kiritilmadi. Qolgan barcha bo'limlar bo'yicha xarajatlar quyidagicha taqsimlanadi: simulyatsiya bosqichi (11 ta ish o'rni) — taxminan 14 668 dollar (190 684 000 so'm); dronlar — 2 990 dollar (38 870 000 so'm); boshqaruv va ko'rish jihozlari — 1 090 dollar (14 170 000 so'm); batareya va zaryadlash tizimi — 1 369 dollar (17 797 000 so'm); ehtiyot qismlar — 1 310 dollar (17 030 000 so'm); ta'mirlash asboblari — 370 dollar (4 810 000 so'm); xavfsizlik jihozlari — 1 170 dollar (15 210 000 so'm) va musobaqa trassasi inventari — 350 dollar (4 550 000 so'm).
 
-**To'liq variant:** ≈ **23 317 USD** ≈ **303 121 000 so'm**
-**Tejamkor variant** (RTX 3050 + Linux + setevoy filtr): ≈ **20 300 USD** ≈ **264 000 000 so'm**
+Shunday qilib, loyihaning umumiy narxi taxminan **23 317 AQSh dollari** yoki **303 121 000 so'm**ni tashkil etadi. Agar byudjet cheklangan bo'lsa, simulyatsiya kompyuterlarini arzonroq konfiguratsiyada (masalan, RTX 3050 videokartasi va bepul operatsion tizim bilan) tashkil etish hisobiga loyiha narxini taxminan **20 300 dollar** yoki **264 000 000 so'm**ga tushirish mumkin. Shuni alohida ta'kidlash lozimki, mazkur summalarning eng katta ulushi (taxminan 63 foizi) simulyatsiya kompyuterlariga to'g'ri keladi va bu o'quvchilarni qimmat dronlarni shikastlamasdan tayyorlash uchun eng oqilona va uzoq muddatli investitsiya hisoblanadi.
 
 ---
 
 ## 11. KUTILAYOTGAN NATIJALAR
 
-1. Litseyda zamonaviy FPV-dron o'quv bazasi tashkil etiladi.
-2. 10 nafar o'quvchi nazariy, simulyatsion va amaliy ko'nikmalarni egallaydi.
-3. «TECHNO DRIVE — 2026» musobaqasining Drone Racing va Drone Darts yo'nalishlarida litsey jamoasi munosib ishtirok etadi.
-4. Kelgusida dron yo'nalishi bo'yicha doimiy to'garak/o'quv jarayoni yo'lga qo'yiladi.
+Mazkur loyihaning amalga oshirilishi litsey va umuman ichki ishlar organlari tizimi uchun bir qator muhim natijalarni beradi. Avvalo, Ichki ishlar akademiyasi litseyida zamonaviy talablarga to'liq javob beradigan FPV-dron o'quv bazasi tashkil etiladi. Bu baza nafaqat bir martalik musobaqa uchun, balki uzoq yillar davomida xizmat qiladigan barqaror o'quv infratuzilmasi sifatida shakllanadi va litseyning moddiy-texnik salohiyatini sezilarli darajada oshiradi.
+
+Ikkinchidan, 10 nafar o'quvchi nazariy bilimlarni, kompyuter simulyatsiyasi orqali olingan boshlang'ich ko'nikmalarni hamda haqiqiy dronlarni boshqarish bo'yicha amaliy malakalarni bosqichma-bosqich va to'liq egallaydi. Uch bosqichli ta'lim tizimi o'quvchilarda mustahkam, ishonchli va xavfsiz uchish ko'nikmalarini shakllantiradi. Bundan tashqari, o'quvchilar dronlarni mustaqil yig'ish, sozlash va ta'mirlash ko'nikmalarini ham egallaydilar, bu esa ularning texnik savodxonligini va muhandislik tafakkurini rivojlantiradi.
+
+Uchinchidan, litsey jamoasi «TECHNO DRIVE — 2026» ochiq musobaqasining «Drone Racing» va «Drone Darts» yo'nalishlarida munosib ishtirok etish imkoniyatiga ega bo'ladi. Bu nafaqat o'quvchilar uchun katta tajriba va rag'bat, balki litsey hamda butun ichki ishlar tizimining obro'sini oshiradigan, yoshlarning iqtidorini namoyon etadigan muhim sahnadir. Musobaqada erishilgan natijalar kelgusi avlod o'quvchilari uchun ham ilhom manbai bo'lib xizmat qiladi.
+
+To'rtinchidan, loyiha doirasida yaratilgan o'quv bazasi asosida litseyda dron yo'nalishi bo'yicha doimiy faoliyat yurituvchi to'garak yoki o'quv kursi yo'lga qo'yiladi. Bu esa har yili yangi o'quvchilarni bu sohaga jalb etish, ularning qiziqishini rivojlantirish va iqtidorli yoshlarni erta yoshdan aniqlash imkonini beradi. Shu tariqa, bir martalik xarajat uzoq muddatli va takrorlanuvchi ta'lim qiymatiga aylanadi.
+
+Beshinchidan va eng muhimi, mazkur yo'nalish o'quvchilarni kelgusida ichki ishlar organlari faoliyatida dolzarb bo'lgan zamonaviy texnologiyalarga yo'naltiradi. Dron texnologiyalari jamoat tartibini saqlash, hududlarni monitoring qilish, qidiruv-qutqaruv operatsiyalari va xavfsizlikni ta'minlash sohalarida tobora keng qo'llanilmoqda. Ushbu loyiha orqali tarbiyalanayotgan yoshlar kelajakda ana shu yo'nalishlarda malakali mutaxassislar bo'lib yetishishi, mamlakatimiz ichki ishlar tizimini zamonaviy, texnologik jihatdan rivojlangan kadrlar bilan ta'minlashga xizmat qiladi.
 
 ---
 
